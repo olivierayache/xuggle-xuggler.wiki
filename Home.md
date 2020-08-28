@@ -6,5 +6,7 @@ It's based on version 3.0.10 of FFmpeg.
 Two version are available for Linux: LGPLv3 version and GPLv3 version (with libx264 encoder). 
 One LGPLv3 version is available for Android (64 bits) 
 
+Project Roadmap is described [here](https://github.com/olivierayache/xuggle-xuggler/projects/1)
+
 
 
